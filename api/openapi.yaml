@@ -1,0 +1,23 @@
+openapi: 3.1.0
+info:
+  title: AI MIS Analytics Showcase API
+  version: 0.1.0
+paths:
+  /questions:
+    post:
+      summary: Ask a governed business question
+      responses:
+        "200":
+          description: Answer and chart-ready data
+  /reports/monthly-summary:
+    get:
+      summary: Get monthly executive summary
+      responses:
+        "200":
+          description: Mock monthly report
+  /audit/events:
+    get:
+      summary: List audit events for authorized admin
+      responses:
+        "200":
+          description: Audit events
