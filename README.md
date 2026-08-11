@@ -2,9 +2,15 @@
 
 Status: public sanitized showcase.
 
+Last updated: 11 August 2026.
+
 > Public sanitized showcase version based on real product experience.
 
 This repository demonstrates an AI analytics assistant for MIS and business reporting. It uses mock data and simplified architecture to show natural language querying, explanatory analytics, predictive insights, prescriptive recommendations, role-based access, auditability, and data governance.
+
+## Latest Related Evidence
+
+Recent BuildAI work strengthens the same product principles: evaluation scorecards retain dataset, prompt/configuration, model, evaluator, and code provenance; run surfaces show cost and outcome evidence; and deployment gates explain blocked or incomplete quality evidence. This repository remains a fictional analytics reference implementation.
 
 ## What This Shows
 
